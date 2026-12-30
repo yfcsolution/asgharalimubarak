@@ -1,5 +1,8 @@
 # Advertisement creatives
 
+Ads for both companies are live HTML/SVG designs in `src/components/ads/AdCreative.tsx`, chosen by the
+`creative` field in `src/data/ads.ts`. The image files below are used only when `creative` is removed.
+
 ## Slice 'n' Story
 
 Files:

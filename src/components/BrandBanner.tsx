@@ -69,22 +69,18 @@ function NameFace() {
       <circle cx="100" cy="100" r="95" fill="#f3d58d" />
       <circle cx="100" cy="100" r="92" fill="url(#name-disc)" />
       <g textAnchor="middle" fill="url(#name-gold)" fontWeight="700">
-        <text x="100" y="62" fontSize="28" textLength="136" lengthAdjust="spacingAndGlyphs">
+        <text x="100" y="72" fontSize="29" textLength="138" lengthAdjust="spacingAndGlyphs">
           AAM NEWS
         </text>
-        <text x="100" y="88" fontSize="23" textLength="112">
+        <text x="100" y="101" fontSize="24" textLength="112">
           DIGITAL
         </text>
       </g>
-      <path d="M45 99H92M108 99H155" stroke="#c9973f" strokeWidth="1.2" />
-      <path d="M100 94l5 5-5 5-5-5z" fill="#f3d58d" />
-      <g textAnchor="middle" fill="#fff" fontWeight="600" fontStyle="italic" fontSize="16">
-        <text x="100" y="119">“New Generation’s</text>
-        <text x="100" y="137">News Leader”</text>
-      </g>
-      <g textAnchor="middle" fill="url(#name-gold)" fontWeight="700" fontSize="12.5">
-        <text x="100" y="158">40 Years of Excellence</text>
-        <text x="100" y="173">in Journalism</text>
+      <path d="M45 114H92M108 114H155" stroke="#c9973f" strokeWidth="1.2" />
+      <path d="M100 109l5 5-5 5-5-5z" fill="#f3d58d" />
+      <g textAnchor="middle" fill="#fff" fontWeight="600" fontStyle="italic" fontSize="17">
+        <text x="100" y="138">“New Generation’s</text>
+        <text x="100" y="159">News Leader”</text>
       </g>
     </svg>
   );
@@ -125,9 +121,9 @@ export function BrandBanner() {
           <p className="brand-banner-slogan">
             <strong>2027</strong>, {SITE_SLOGAN.replace("'", "’")}
           </p>
+          <p className="brand-banner-years">40 Years of Excellence in Journalism</p>
           <p className="brand-banner-promise">
-            40 years of Responsible, Credible, Truth and Accurate Journalism{" "}
-            <em>without fear or favor</em>
+            Responsible · Credible · Truthful · Accurate <em>without fear or favor</em>
           </p>
         </div>
         <Coin className="brand-coin--aam" back={<NameFace />}>

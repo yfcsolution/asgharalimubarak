@@ -1,8 +1,12 @@
+export type AdCreativeId = "yfc" | "slice";
+
 export interface AdCampaign {
   id: string;
   name: string;
   image: string;
   mobileImage?: string;
+  /** Live HTML creative; the image is used only when this is absent. */
+  creative?: AdCreativeId;
   destinationUrl: string;
   alt: string;
   label?: string;
@@ -21,24 +25,25 @@ export const YFC_SOLUTION_URL = "https://yfcsolution.com/";
 export const LOCAL_AD_CAMPAIGNS: AdCampaign[] = [
   {
     id: "slice-n-story-sidebar",
+    creative: "slice",
     name: "Slice 'n' Story",
     image: "/ads/slice-n-story-sidebar.webp",
     mobileImage: "/ads/slice-n-story-mobile.webp",
     destinationUrl: SLICE_N_STORY_URL,
-    alt: "Slice 'n' Story pizza restaurant — open location in Google Maps",
+    alt: "Slice 'n' Story pizza, Bani Gala — open location in Google Maps",
     label: "Advertisement",
     placement: "sidebar",
-    // Hidden 30 Dec 2026: source artwork is faulty. Set to true once new artwork is in public/ads.
-    enabled: false,
+    enabled: true,
     priority: 10,
   },
   {
     id: "yfc-solution-sidebar",
+    creative: "yfc",
     name: "YFC Solution",
     image: "/ads/yfc-solution-sidebar.webp",
     mobileImage: "/ads/yfc-solution-mobile.webp",
     destinationUrl: YFC_SOLUTION_URL,
-    alt: "YFC Solution professional websites and digital services",
+    alt: "YFC Solution — websites, CRM, software and marketing",
     label: "Advertisement",
     placement: "sidebar-secondary",
     enabled: true,
@@ -46,11 +51,12 @@ export const LOCAL_AD_CAMPAIGNS: AdCampaign[] = [
   },
   {
     id: "yfc-solution-leaderboard",
+    creative: "yfc",
     name: "YFC Solution",
     image: "/ads/yfc-solution-leaderboard.webp",
     mobileImage: "/ads/yfc-solution-mobile.webp",
     destinationUrl: YFC_SOLUTION_URL,
-    alt: "YFC Solution professional websites and digital services",
+    alt: "YFC Solution — websites, CRM, software and marketing",
     label: "Advertisement",
     placement: "header",
     enabled: true,
@@ -58,11 +64,12 @@ export const LOCAL_AD_CAMPAIGNS: AdCampaign[] = [
   },
   {
     id: "slice-n-story-leaderboard",
+    creative: "slice",
     name: "Slice 'n' Story",
     image: "/ads/slice-n-story-leaderboard.webp",
     mobileImage: "/ads/slice-n-story-mobile.webp",
     destinationUrl: SLICE_N_STORY_URL,
-    alt: "Slice 'n' Story pizza restaurant — open location in Google Maps",
+    alt: "Slice 'n' Story pizza, Bani Gala — open location in Google Maps",
     label: "Advertisement",
     placement: "header",
     enabled: false,
@@ -70,11 +77,12 @@ export const LOCAL_AD_CAMPAIGNS: AdCampaign[] = [
   },
   {
     id: "yfc-solution-inline",
+    creative: "yfc",
     name: "YFC Solution",
     image: "/ads/yfc-solution-inline.webp",
     mobileImage: "/ads/yfc-solution-mobile.webp",
     destinationUrl: YFC_SOLUTION_URL,
-    alt: "YFC Solution professional websites and digital services",
+    alt: "YFC Solution — websites, CRM, software and marketing",
     label: "Advertisement",
     placement: "inline",
     enabled: true,

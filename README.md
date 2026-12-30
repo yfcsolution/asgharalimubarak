@@ -11,7 +11,7 @@ Production domain: https://asgharalimubarak.com
 - Tailwind CSS + `@tailwindcss/typography`
 - Server Components with WordPress REST API fetching
 - Incremental Static Regeneration (`revalidate = 60`)
-- Vercel / GitHub compatible
+- Self-hosted on Coolify
 
 ## Environment
 
@@ -22,21 +22,21 @@ WORDPRESS_API_URL=https://public-api.wordpress.com/wp/v2/sites/asgharalimubarakb
 NEXT_PUBLIC_SITE_URL=http://localhost:3000
 ```
 
-### Production / Preview / Development (Vercel)
+### Production (Coolify)
 
 ```bash
 WORDPRESS_API_URL=https://public-api.wordpress.com/wp/v2/sites/asgharalimubarakblog.wordpress.com
 NEXT_PUBLIC_SITE_URL=https://asgharalimubarak.com
 ```
 
-Apply the Vercel variables to **Production**, **Preview**, and **Development**.
+## Hosting
 
-## Vercel project settings
+Production runs on a self-hosted Coolify server (moved from Vercel, December 2026).
 
-- **Production Branch:** `main`
-- **Framework Preset:** Next.js
-- **Root Directory:** `.` (repository root)
-- After merging to `main`, redeploy the latest `main` commit **without build cache**
+- **Production branch:** `main`
+- **Build / start:** `npm run build` / `npm start` (port 3000)
+- Set `WORDPRESS_API_URL` and `NEXT_PUBLIC_SITE_URL` in Coolify. `NEXT_PUBLIC_SITE_URL` must also be available at build time.
+- Article snapshots are written to `.content-cache`. Mount it as persistent storage to keep them across deployments.
 
 ## Scripts
 
@@ -61,7 +61,7 @@ If `WORDPRESS_API_URL` is missing, the public WordPress.com proxy is used automa
 
 Health check: `/api/health/wordpress` (returns safe JSON, `Cache-Control: no-store`).
 
-Snapshot persistence is best-effort only on Vercel and never blocks live WordPress responses.
+Snapshot persistence is best-effort and never blocks live WordPress responses.
 
 ### Optional social APIs (server-only)
 

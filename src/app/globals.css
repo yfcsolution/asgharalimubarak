@@ -4605,3 +4605,157 @@ img {
   max-width: 11rem !important;
   object-fit: contain !important;
 }
+
+/* AAM News Digital 2027 homepage banner */
+.brand-banner {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(150, 20, 45, 0.55), transparent 65%),
+    linear-gradient(100deg, #3d0312, #5e0a1f 50%, #3d0312);
+  border-block: 2px solid #c9973f;
+  color: #fff;
+}
+
+.brand-banner-inner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2.5rem);
+  width: min(100% - 2rem, 1240px);
+  margin-inline: auto;
+  padding-block: 1.1rem;
+}
+
+.brand-banner-seal {
+  height: auto;
+}
+
+.brand-banner-seal--quaid {
+  width: clamp(104px, 11vw, 150px);
+}
+
+.brand-banner-seal--aam {
+  width: clamp(124px, 14vw, 190px);
+}
+
+.brand-banner-copy {
+  text-align: center;
+}
+
+.brand-banner-copy p {
+  margin: 0;
+}
+
+.brand-banner-title {
+  color: #efc777;
+  font-size: clamp(1.9rem, 4.6vw, 3.4rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.brand-banner-title span {
+  color: #fff;
+  font-style: italic;
+}
+
+.brand-banner .brand-banner-name {
+  margin-top: 0.3rem;
+  font-family: var(--font-sans);
+  font-size: clamp(0.85rem, 1.5vw, 1.1rem);
+  letter-spacing: 0.22em;
+}
+
+.brand-banner .brand-banner-slogan {
+  margin-top: 0.5rem;
+  color: #efc777;
+  font-size: clamp(1.1rem, 2.2vw, 1.6rem);
+  font-style: italic;
+}
+
+.brand-banner .brand-banner-promise {
+  margin-top: 0.5rem;
+  font-size: clamp(0.9rem, 1.4vw, 1.05rem);
+  line-height: 1.45;
+}
+
+.brand-banner-promise em {
+  color: #efc777;
+}
+
+@media (max-width: 767px) {
+  .brand-banner-inner {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+  }
+
+  .brand-banner-copy {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .brand-banner-seal {
+    width: 104px;
+  }
+
+  .brand-banner-seal--quaid {
+    justify-self: end;
+  }
+
+  .brand-banner-name {
+    letter-spacing: 0.14em;
+  }
+}
+
+/* Lead image keeps its full frame (headlines are often part of the picture), centred with no grey panel */
+@media (min-width: 768px) {
+  .lead-story-media {
+    display: flex;
+    align-items: center;
+    background: var(--white);
+  }
+
+  .lead-story-media .media-link {
+    flex: 1;
+    min-height: 0;
+  }
+
+  .lead-story-media .media-link,
+  .lead-story-media .post-image-frame,
+  .lead-story-media .image-fallback {
+    aspect-ratio: 16 / 9;
+    min-height: 0;
+  }
+}
+
+/* Ad label overlays the creative so the fixed-ratio slot does not crop it */
+.ad-rotation .ad-link {
+  position: relative;
+  border: 0;
+}
+
+.ad-rotation .ad-label {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 1;
+  margin: 0;
+  font-size: 0.55rem;
+}
+
+/* Header menu wraps instead of showing a scrollbar */
+.newsroom-nav .primary-nav-list {
+  flex-wrap: wrap;
+  overflow: visible;
+}
+
+@media (min-width: 1200px) {
+  .newsroom-nav .nav-link,
+  .newsroom-nav .nav-more-button {
+    padding-inline: 0.38rem;
+    font-size: 0.76rem;
+    letter-spacing: 0;
+  }
+
+  .newsroom-search {
+    width: min(100%, 9.5rem);
+  }
+}

@@ -39,7 +39,7 @@ function AdLink({
         {campaign.label ?? "Advertisement"}
       </span>
       <Image
-        src={campaign.mobileImage && width <= 400 ? campaign.mobileImage : campaign.image}
+        src={campaign.image}
         alt={campaign.alt}
         width={width}
         height={height}

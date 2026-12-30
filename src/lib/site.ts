@@ -123,6 +123,11 @@ export function getSiteUrl(): string {
     return url;
   }
 
+  // Self-hosted production (Coolify) without the variable set must not emit localhost links
+  if (process.env.NODE_ENV === "production") {
+    return PRODUCTION_SITE_URL;
+  }
+
   return "http://localhost:3000";
 }
 

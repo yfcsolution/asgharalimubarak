@@ -38,7 +38,7 @@ export function BrandBanner() {
         </div>
         <Image
           src="/images/banner/aam-news-digital-seal.webp"
-          alt="AAM News Digital seal with portrait of Asghar Ali Mubarak, 2027"
+          alt="AAM News Digital seal with gold relief portrait of Asghar Ali Mubarak, 2027"
           width={560}
           height={560}
           className="brand-banner-seal brand-banner-seal--aam"

@@ -4767,6 +4767,18 @@ img {
   line-height: 1.45;
 }
 
+.brand-banner .brand-banner-years {
+  display: inline-block;
+  margin-top: 0.55rem;
+  padding: 0.28rem 1rem;
+  border: 1px solid #c9973f;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.22);
+  color: #fbe6b5;
+  font-size: clamp(0.98rem, 1.7vw, 1.25rem);
+  font-weight: 700;
+}
+
 .brand-banner-promise em {
   color: #efc777;
 }
@@ -4865,6 +4877,305 @@ img {
   .brand-coin-inner,
   .brand-coin-ripple,
   .brand-banner-title {
+    animation: none;
+  }
+}
+
+/* ---------- Live ad creatives ---------- */
+.ad-rotation.ad-leaderboard {
+  height: 116px;
+  max-width: 970px !important;
+  aspect-ratio: auto !important;
+}
+
+.ad-rotation.ad-inline {
+  height: 124px;
+  max-width: 760px !important;
+  aspect-ratio: auto !important;
+}
+
+.ad-rotation.ad-sidebar {
+  max-width: 340px !important;
+  aspect-ratio: 340 / 290 !important;
+}
+
+.ad-rotation {
+  border-radius: 10px;
+}
+
+.ad-rotation .ad-link {
+  height: 100%;
+}
+
+.ad-rotation .ad-label {
+  top: 6px;
+  right: 6px;
+  z-index: 3;
+  padding: 0.12rem 0.4rem;
+  border: 0;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font-size: 0.56rem;
+  letter-spacing: 0.08em;
+}
+
+.ad-rotation-slide {
+  container-type: size;
+}
+
+.adc {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  height: 100%;
+  padding: 18px 18px 16px;
+  overflow: hidden;
+  color: #fff;
+  font-family: var(--font-sans);
+  line-height: 1.25;
+}
+
+.adc-brand,
+.adc-copy,
+.adc-cta {
+  position: relative;
+  z-index: 1;
+}
+
+.adc-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.adc-headline {
+  font-size: 1.42rem;
+  font-weight: 800;
+  line-height: 1.16;
+  letter-spacing: -0.01em;
+}
+
+.adc-cta {
+  overflow: hidden;
+  padding: 0.6rem 1rem;
+  border-radius: 7px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.adc-cta::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 38%, rgba(255, 255, 255, 0.5) 50%, transparent 62%);
+  transform: translateX(-110%);
+  animation: adc-shine 5s ease-in-out infinite;
+}
+
+.ad-link:hover .adc-cta,
+.ad-link:focus-visible .adc-cta {
+  filter: brightness(1.12);
+}
+
+/* YFC Solution */
+.adc--yfc {
+  background:
+    radial-gradient(circle at 88% 12%, rgba(124, 58, 237, 0.5), transparent 46%),
+    radial-gradient(circle at 8% 100%, rgba(14, 148, 160, 0.42), transparent 48%),
+    #0d1830;
+}
+
+.adc--yfc::before {
+  content: "";
+  position: absolute;
+  inset: -32px;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+  background-size: 32px 32px;
+  animation: adc-grid 9s linear infinite;
+}
+
+.adc--yfc .adc-brand {
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.adc--yfc .adc-brand b {
+  background: linear-gradient(90deg, #22c3cf, #5b8bff 55%, #b08cff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  font-size: 1.5rem;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+}
+
+.adc-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.adc-tags span {
+  padding: 0.16rem 0.55rem;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  color: #dbe6ff;
+  font-size: 0.74rem;
+}
+
+.adc--yfc .adc-cta {
+  background: #1d55d9;
+}
+
+/* Slice 'n' Story */
+.adc--slice {
+  background:
+    radial-gradient(circle at 92% 62%, rgba(255, 138, 31, 0.5), transparent 52%),
+    #15100d;
+}
+
+.adc--slice .adc-brand {
+  color: #ffc845;
+  font-size: 1.5rem;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.adc--slice .adc-copy {
+  max-width: 54%;
+}
+
+.adc-place {
+  color: #f3dcc2;
+  font-size: 0.8rem;
+}
+
+.adc--slice .adc-cta {
+  background: #ffc845;
+  color: #1c120a;
+}
+
+.adc-pizza {
+  position: absolute;
+  right: -46px;
+  bottom: -34px;
+  width: 218px;
+  height: 218px;
+  overflow: visible;
+  transform: rotate(-42deg);
+  filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.55));
+}
+
+.adc-pizza-slice {
+  animation: adc-slice 4.5s ease-in-out infinite;
+}
+
+@keyframes adc-shine {
+  0%,
+  60% {
+    transform: translateX(-110%);
+  }
+
+  100% {
+    transform: translateX(110%);
+  }
+}
+
+@keyframes adc-grid {
+  to {
+    transform: translate(32px, 32px);
+  }
+}
+
+@keyframes adc-slice {
+  0%,
+  100% {
+    transform: translate(3px, -4px);
+  }
+
+  50% {
+    transform: translate(13px, -17px);
+  }
+}
+
+/* Wide slots: header and in-article */
+@container (min-aspect-ratio: 2/1) {
+  .adc {
+    flex-direction: row;
+    align-items: center;
+    gap: 26px;
+    padding: 12px 24px;
+  }
+
+  .adc-copy {
+    flex: 1;
+    gap: 8px;
+  }
+
+  .adc-headline {
+    font-size: 1.3rem;
+  }
+
+  .adc--slice .adc-copy {
+    max-width: none;
+  }
+
+  .adc-pizza {
+    right: 190px;
+    bottom: -52px;
+  }
+}
+
+/* Wide but small: phones */
+@container (min-aspect-ratio: 2/1) and (max-width: 560px) {
+  .adc {
+    flex-wrap: wrap;
+    align-content: center;
+    gap: 6px 12px;
+    padding: 10px 14px;
+  }
+
+  .adc-brand {
+    flex-basis: 100%;
+  }
+
+  .adc--yfc .adc-brand b {
+    font-size: 1.2rem;
+  }
+
+  .adc--yfc .adc-brand {
+    font-size: 0.9rem;
+  }
+
+  .adc-headline {
+    font-size: 0.98rem;
+  }
+
+  .adc-tags {
+    display: none;
+  }
+
+  .adc-cta {
+    max-width: 44%;
+    padding: 0.5rem 0.7rem;
+    font-size: 0.78rem;
+    line-height: 1.2;
+    text-align: center;
+    white-space: normal;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .adc-cta::after,
+  .adc--yfc::before,
+  .adc-pizza-slice {
     animation: none;
   }
 }

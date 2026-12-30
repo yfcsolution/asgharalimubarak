@@ -6,6 +6,7 @@ import Link from "next/link";
 import type { AdCampaign } from "@/data/ads";
 import { trackEvent } from "@/lib/analytics";
 
+import { AdCreative } from "./AdCreative";
 import { AdRotation } from "./AdRotation";
 
 type AdLinkProps = {
@@ -38,15 +39,19 @@ function AdLink({
       <span className="ad-label" aria-label="Advertisement">
         {campaign.label ?? "Advertisement"}
       </span>
-      <Image
-        src={campaign.image}
-        alt={campaign.alt}
-        width={width}
-        height={height}
-        className="ad-image"
-        sizes={`(max-width: 768px) 100vw, ${width}px`}
-        loading="lazy"
-      />
+      {campaign.creative ? (
+        <AdCreative creative={campaign.creative} />
+      ) : (
+        <Image
+          src={campaign.image}
+          alt={campaign.alt}
+          width={width}
+          height={height}
+          className="ad-image"
+          sizes={`(max-width: 768px) 100vw, ${width}px`}
+          loading="lazy"
+        />
+      )}
     </Link>
   );
 }

@@ -1,6 +1,3 @@
-import { existsSync } from "node:fs";
-import { join } from "node:path";
-
 export interface AdCampaign {
   id: string;
   name: string;
@@ -20,10 +17,6 @@ export interface AdCampaign {
 export const SLICE_N_STORY_URL = "https://share.google/BFjmaS80FaZiyhrso";
 export const YFC_SOLUTION_URL = "https://yfcsolution.com/";
 
-const SLICE_SOURCE = join(process.cwd(), "public/ads/slice-n-story-source.jpg");
-const SLICE_SIDEBAR = join(process.cwd(), "public/ads/slice-n-story-sidebar.webp");
-const SLICE_CREATIVES_READY = existsSync(SLICE_SOURCE) && existsSync(SLICE_SIDEBAR);
-
 /** Real sponsor campaigns. */
 export const LOCAL_AD_CAMPAIGNS: AdCampaign[] = [
   {
@@ -35,7 +28,8 @@ export const LOCAL_AD_CAMPAIGNS: AdCampaign[] = [
     alt: "Slice 'n' Story pizza restaurant — open location in Google Maps",
     label: "Advertisement",
     placement: "sidebar",
-    enabled: SLICE_CREATIVES_READY,
+    // Hidden 30 Dec 2026: source artwork is faulty. Set to true once new artwork is in public/ads.
+    enabled: false,
     priority: 10,
   },
   {

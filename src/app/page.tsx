@@ -2,6 +2,7 @@ import Link from "next/link";
 
 import { AdBanner } from "@/components/ads/AdBanner";
 import { ArticleCard } from "@/components/ArticleCard";
+import { BrandBanner } from "@/components/BrandBanner";
 import { CampaignBanner } from "@/components/CampaignBanner";
 import { CategoryNewsSection } from "@/components/CategoryNewsSection";
 import { FeedUnavailablePanel } from "@/components/FeedUnavailablePanel";
@@ -250,6 +251,8 @@ export default async function HomePage() {
         updatedIso={updatedIso}
         updatedLabel={updatedLabel}
       />
+
+      <BrandBanner />
 
       <CampaignBanner />
 

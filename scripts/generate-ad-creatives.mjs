@@ -37,7 +37,12 @@ def draw_yfc(w, h, cta="Visit YFC Solution"):
     draw.rounded_rectangle((12, 12, w - 12, h - 12), radius=10, outline=(45, 130, 120), width=2)
     title_font = font_b if h >= 120 else font_m
     draw.text((22, 18 if h >= 120 else 12), "YFC Solution", fill="#e8fffb", font=title_font)
-    if h >= 120:
+    if w <= 300:
+        draw.text((22, 62), "Professional Websites\\nand Digital Solutions", fill="#ffffff", font=font_m, spacing=6)
+        draw.text((22, 122), "Web development, software,\\nbranding and digital products", fill="#b8d9d3", font=font_s, spacing=5)
+        draw.rounded_rectangle((22, h - 54, 210, h - 22), radius=8, fill=(15, 92, 86))
+        draw.text((34, h - 46), cta, fill="#ffffff", font=font_s)
+    elif h >= 120:
         draw.text((22, 56), "Professional Websites and Digital Solutions", fill="#ffffff", font=font_s)
         draw.text((22, 78), "Web development, software, branding and digital products", fill="#b8d9d3", font=font_xs)
         draw.rounded_rectangle((22, h - 38, min(w - 22, 220), h - 14), radius=8, fill=(15, 92, 86))
